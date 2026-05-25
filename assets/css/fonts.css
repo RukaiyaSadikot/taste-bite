@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'IM FELL Double Pica';
+    src: url('../fonts/IM_FELL_Double_Pica_Roman.woff2') format('woff2'),
+        url('../fonts/IM_FELL_Double_Pica_Roman.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IM FELL Double Pica';
+    src: url('../fonts/IM_FELL_Double_Pica_Italic.woff2') format('woff2'),
+        url('../fonts/IM_FELL_Double_Pica_Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+

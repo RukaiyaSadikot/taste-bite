@@ -1,0 +1,70 @@
+:root{
+    --primary-color: #2B6662;
+    --text-primary: #2B6662;
+    --bs-primary-rgb:43, 102, 98;
+
+
+}
+body{
+        font-family: 'IM FELL Double Pica';
+        font-size: 16px;
+
+}
+.hero {
+  background-image: url(../images/food/tart.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 550px;
+  width: 100%;
+  position: relative;
+  box-shadow: inset 0 -100px 80px rgba(0,0,0,0.6);
+  position: relative;
+}
+.hero-text {
+  position: absolute;
+  bottom: 20px;   
+  left: 10%;     
+  color: #fff; 
+  font-size: 76px;
+}
+.title p{
+    font-size: 40px;
+}
+.rating {
+    color: #ff642f;
+}
+.card img {
+  width: 100%;       /* fixed height */
+  object-fit: contain;   /* crop image nicely */
+  border-radius: 8px;  /* rounded corners */
+}
+.person img{
+    width: 32px;
+    height: 32px ;
+}
+.curated-collection .card p{
+    font-size: 35px;
+}
+.inbox {
+    background-color: #FFD8CA;
+}
+.h1{
+    font-size: 76px;
+}
+.btn-custom{
+    background-color: #ff642f;
+    color: #fff;
+    
+}
+.card {
+  overflow: hidden; /* keeps zoom inside card */
+}
+
+.card img {
+  transition: transform 0.4s ease;
+}
+
+.card img:hover {
+  transform: scale(1.2);
+}

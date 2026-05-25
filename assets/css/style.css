@@ -35,9 +35,9 @@ body{
     color: #ff642f;
 }
 .card img {
-  width: 100%;       /* fixed height */
-  object-fit: contain;   /* crop image nicely */
-  border-radius: 8px;  /* rounded corners */
+  width: 100%;       
+  object-fit: contain;   
+  border-radius: 8px;  
 }
 .person img{
     width: 32px;
@@ -56,15 +56,4 @@ body{
     background-color: #ff642f;
     color: #fff;
     
-}
-.card {
-  overflow: hidden; /* keeps zoom inside card */
-}
-
-.card img {
-  transition: transform 0.4s ease;
-}
-
-.card img:hover {
-  transform: scale(1.2);
 }
